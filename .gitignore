@@ -1,0 +1,3 @@
+sethandler
+*.o
+.DS_Store
